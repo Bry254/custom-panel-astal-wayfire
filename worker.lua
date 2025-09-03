@@ -1,0 +1,1 @@
+print(table.unpack({"a", "b", 25}))

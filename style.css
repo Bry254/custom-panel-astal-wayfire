@@ -1,0 +1,36 @@
+/* * { all: unset; } */
+
+.launcher {
+    border: none;
+    /* border-radius: 0 20px 20px 0; */
+    margin-left: 1px;
+    margin-right: 3px;
+    border-bottom: 2px solid white;
+}
+
+
+.launcherfocus {
+    border: none;
+    /* border-radius: 0 20px 20px 0; */
+    margin-left: 1px;
+    margin-right: 3px;
+    border-bottom: 2px solid blue;
+    
+}
+
+
+* {
+    font-size: 20px;
+    
+}
+
+.hora {
+    font-size: 15px;
+}
+
+
+
+.option {
+    font-size: 5px;
+    background-color: transparent;
+}
